@@ -83,7 +83,6 @@ The objective of this dashboard is to help business users monitor sales performa
 
 ![Customer Analysis](Images/Customer Analysis.png)
 
-
 ---
 
 ## Dataset
