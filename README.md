@@ -63,26 +63,19 @@ The objective of this dashboard is to help business users monitor sales performa
 
 ### Executive Summary
 
-![Executive Summary](Images/Executive Summary.png)
-
----
+![Executive Summary](Images/executive-summary.png)
 
 ### Territory Analysis
 
-![Territory Analysis](Images/Territory Analysis.png)
-
----
+![Territory Analysis](Images/territory-analysis.png)
 
 ### Product Analysis
 
-![Product Analysis](Images/Product Analysis.png)
-
----
+![Product Analysis](Images/product-analysis.png)
 
 ### Customer Analysis
 
-![Customer Analysis](Images/Customer Analysis.png)
-
+![Customer Analysis](Images/customer-analysis.png)
 ---
 
 ## Dataset
