@@ -118,4 +118,4 @@ AdventureWorks-PowerBI-Dashboard
 
 GitHub: https://github.com/itsasraf
 
-LinkedIn: Add your LinkedIn profile URL here.
+LinkedIn: www.linkedin.com/in/md-asraf-ibney-ajad-7719522a0
